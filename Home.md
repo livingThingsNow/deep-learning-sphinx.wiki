@@ -11,19 +11,11 @@ intel@intel:~$ source ~/sphinx/bin/activate
 2: visit to  https://github.com/livingThingsNow/sphinx-pages-1
 
 (sphinx) intel@intel:~/html_doc/sphinx-pages-test$ git clone https://github.com/livingThingsNow/sphinx-pages-1.git
-Cloning into 'sphinx-pages-1'...
-remote: Enumerating objects: 190, done.
-remote: Total 190 (delta 0), reused 0 (delta 0), pack-reused 190
-Receiving objects: 100% (190/190), 1.45 MiB | 1.63 MiB/s, done.
-Resolving deltas: 100% (85/85), done.
+
 3:
 (sphinx) intel@intel:~/html_doc/sphinx-pages-test/sphinx-pages-1$ sphinx-build -b html . _build
 ----------------------------------------------------------------
 The HTML pages are in _build.
-file:///home/intel/html_doc/sphinx-pages-test/sphinx-pages-1/_build/index.html
-
-file:///home/intel/html_doc/sphinx-pages-test/sphinx-pages-1/_build/_sources/index.rst.txt
-
 html_doc → sphinx-pages-test→ sphinx-pages-1 → 
 sphnix-pages.rts
 index.rts
@@ -51,7 +43,7 @@ git commit -m "first commit"
 git remote add origin https://github.com/livingThingsNow/-deep-learning-sphinx.git
 git push -u origin master
 
-push an existing repository from the command line
+**push an existing repository from the command line**
 git remote add origin https://github.com/livingThingsNow/-deep-learning-sphinx.git
 git push -u origin master
 
